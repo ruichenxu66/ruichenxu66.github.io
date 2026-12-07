@@ -7,7 +7,7 @@ redirect_from:
   - /about.html
 ---
 
-**Contact**: xr021@ie.cuhk.edu.hk / ruichenxu@link.cuhk.edu.hk / rcxu642@gmail.com
+**Contact**: ruichenxu@link.cuhk.edu.hk / rcxu642@gmail.com
 
 I am a PhD candidate at The Chinese University of Hong Kong. My recent research focuses on understanding the theoretical foundations of how LLMs and neural networks learn (reasoning, knowledge mechanisms, etc.).
 I'm also broadly interested in mechanistic interpretability, AI safety, and privacy.
@@ -18,6 +18,7 @@ I'm also broadly interested in mechanistic interpretability, AI safety, and priv
 ## Selected Publications
 [Filtering with Self-Attention and Storing with MLP: One-Layer Transformers Can Provably Acquire and Extract Knowledge](https://arxiv.org/abs/2508.00901) <br>
 **Ruichen Xu**, Kexin Chen 
+Advances in Neural Information Processing Systems, 2026
 
 [Feature Resemblance: Towards a Theoretical Understanding of Analogical Reasoning in Transformers](https://arxiv.org/abs/2603.05143v1)<br>
 **Ruichen Xu**, Wenjing Yan, Ying-Jun Angela Zhang<br>
@@ -28,5 +29,5 @@ International Conference on Machine Learning, 2026.
 International Conference on Machine Learning, 2025.
 
 ## Services
-**Reviewer** of ICDCS 2024, AISTATS 2026, ICML 2026, NeurIPS 2026
+**Reviewer** of ICDCS 2024, AISTATS 2026, ICML 2026, NeurIPS 2026, ICLR 2027, AISTATS 2027
 
