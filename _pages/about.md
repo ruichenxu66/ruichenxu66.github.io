@@ -29,5 +29,5 @@ International Conference on Machine Learning, 2026.
 International Conference on Machine Learning, 2025.
 
 ## Services
-**Reviewer** of ICDCS 2024, AISTATS 2026, ICML 2026, NeurIPS 2026, ICLR 2027, AISTATS 2027
+**Reviewer** of ICDCS 2024, AISTATS 2026-2027, ICML 2026, NeurIPS 2026, ICLR 2027
 
