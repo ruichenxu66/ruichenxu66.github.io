@@ -16,7 +16,7 @@ I'm also broadly interested in mechanistic interpretability and optimization.
 
 ---
 ## Selected Publications
-[Filtering with Self-Attention and Storing with MLP: One-Layer Transformers Can Provably Acquire and Extract Knowledge](https://arxiv.org/abs/2508.00901) <br>
+[When Does Fine-Tuning Extract Stored Knowledge? A Relation-Covering Theory for One-Layer Transformers](https://arxiv.org/abs/2508.00901) <br>
 **Ruichen Xu**, Kexin Chen<br>
 Advances in Neural Information Processing Systems, 2026.
 
