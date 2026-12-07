@@ -7,9 +7,11 @@ author_profile: true
 
 [Feature Resemblance: Towards a Theoretical Understanding of Analogical Reasoning in Transformers](https://arxiv.org/abs/2603.05143v1)<br>
 **Ruichen Xu**, Wenjing Yan, Ying-Jun Angela Zhang
+International Conference on Machine Learning, 2026.
 
 [Filtering with Self-Attention and Storing with MLP: One-Layer Transformers Can Provably Acquire and Extract Knowledge](https://arxiv.org/abs/2508.00901) <br>
 **Ruichen Xu**, Kexin Chen 
+Advances in Neural Information Processing Systems, 2026.
 
 [Rethinking Benign Overfitting in Two-Layer Neural Networks](https://arxiv.org/abs/2502.11893)<br>
 **Ruichen Xu**, Kexin Chen<br>
