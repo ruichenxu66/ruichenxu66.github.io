@@ -10,7 +10,7 @@ redirect_from:
 **Contact**: ruichenxu@link.cuhk.edu.hk / rcxu642@gmail.com
 
 I am a PhD candidate at The Chinese University of Hong Kong. My recent research focuses on understanding the theoretical foundations of how LLMs and neural networks learn (reasoning, knowledge mechanisms, etc.).
-I'm also broadly interested in mechanistic interpretability, AI safety, and privacy.
+I'm also broadly interested in mechanistic interpretability and optimization.
  
 **I am currently seeking research positions.** If you are interested in collaboration or have an open position, please feel free to reach out!
 
